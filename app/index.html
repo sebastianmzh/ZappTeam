@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0D1220">
+<meta name="theme-color" content="#0C0A15">
 <title>ZappTeam</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="archivo-kursiv.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="phone" id="app"><div class="spin">Lädt …</div></main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="vereinsfarben" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%"><feColorMatrix id="farbmatrix" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 1"/></filter></svg>
+<main class="phone" id="app"><div class="spin"></div></main>
 <div id="modal"></div>
-<div id="toast" class="toast" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
 <script src="vendor/supabase.js"></script>
 <script type="module" src="app.js"></script>
 </body>
